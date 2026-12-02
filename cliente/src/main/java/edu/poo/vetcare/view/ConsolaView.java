@@ -46,12 +46,12 @@ public class ConsolaView {
         System.out.println("""
 
                 --- DUEÑOS ---
-                1.  Registrar dueño
-                2.  Listar dueños
-                3.  Consultar un dueño por id
-                4.  Reemplazar un dueño
-                5.  Eliminar un dueño
-                6.     Ver las mascotas de un dueño
+                1. Registrar dueño
+                2. Listar dueños
+                3. Consultar un dueño por id
+                4. Reemplazar un dueño
+                5. Eliminar un dueño
+                6. Ver las mascotas de un dueño
                 0. Volver""");
         return leerEntero("Opción: ");
     }
@@ -65,11 +65,11 @@ public class ConsolaView {
         System.out.println("""
 
                 --- MASCOTAS ---
-                1.  Registrar mascota
-                2.  Listar mascotas
-                3.  Consultar una mascota por id
-                4.  Reemplazar una mascota
-                5.  Eliminar una mascota
+                1. Registrar mascota
+                2. Listar mascotas
+                3. Consultar una mascota por id
+                4. Reemplazar una mascota
+                5. Eliminar una mascota
                 0. Volver""");
         return leerEntero("Opción: ");
     }
@@ -83,12 +83,12 @@ public class ConsolaView {
         System.out.println("""
 
                 --- CITAS ---
-                1.  Registrar cita
-                2.  Listar citas
-                3.  Consultar una cita por id
-                4.  Reemplazar una cita
-                5.  Eliminar una cita
-                6.     Filtrar citas por estado
+                1. Registrar cita
+                2. Listar citas
+                3. Consultar una cita por id
+                4. Reemplazar una cita
+                5. Eliminar una cita
+                6. Filtrar citas por estado
                 0. Volver""");
         return leerEntero("Opción: ");
     }

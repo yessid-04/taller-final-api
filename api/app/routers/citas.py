@@ -1,10 +1,7 @@
 """Endpoints del recurso citas."""
-
 from typing import Annotated
-
 from fastapi import APIRouter, HTTPException, Query, status
 from sqlmodel import Session, select
-
 from app.database import SessionDep
 from app.models import ESTADOS_VALIDOS, Cita, CitaCreate, CitaPublic, Mascota
 

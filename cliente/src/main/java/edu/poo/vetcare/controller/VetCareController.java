@@ -78,6 +78,7 @@ public class VetCareController {
 
     // ---------- Dueños ----------
 
+    /** Despacha la opción elegida en el submenú de dueños. */
     private void ejecutarDuenos(int opcion) {
         switch (opcion) {
             case 1 -> registrarDueno();
@@ -90,22 +91,26 @@ public class VetCareController {
         }
     }
 
+    /** Pide los datos a la vista y crea el dueño en la API (POST). */
     private void registrarDueno() {
         Dueno creado = duenoRepository.crear(vista.leerDueno());
         vista.mostrarMensaje("Dueño registrado: " + creado);
     }
 
+    /** Busca un dueño por id y lo muestra (GET por id). */
     private void consultarDueno() {
         Dueno dueno = duenoRepository.buscarPorId(vista.leerId("dueño"));
         vista.mostrarMensaje("Dueño: " + dueno);
     }
 
+    /** Reemplaza todos los datos de un dueño existente (PUT). */
     private void reemplazarDueno() {
         int id = vista.leerId("dueño");
         Dueno actualizado = duenoRepository.actualizar(id, vista.leerDueno());
         vista.mostrarMensaje("Dueño actualizado: " + actualizado);
     }
 
+    /** Elimina un dueño; la API responde 409 si tiene mascotas (DELETE). */
     private void eliminarDueno() {
         duenoRepository.eliminar(vista.leerId("dueño"));
         vista.mostrarMensaje("Dueño eliminado.");
@@ -113,6 +118,7 @@ public class VetCareController {
 
     // ---------- Mascotas ----------
 
+    /** Despacha la opción elegida en el submenú de mascotas. */
     private void ejecutarMascotas(int opcion) {
         switch (opcion) {
             case 1 -> registrarMascota();
@@ -124,22 +130,26 @@ public class VetCareController {
         }
     }
 
+    /** Pide los datos a la vista y crea la mascota en la API (POST). */
     private void registrarMascota() {
         Mascota creada = mascotaRepository.crear(vista.leerMascota());
         vista.mostrarMensaje("Mascota registrada: " + creada);
     }
 
+    /** Busca una mascota por id y la muestra (GET por id). */
     private void consultarMascota() {
         Mascota mascota = mascotaRepository.buscarPorId(vista.leerId("mascota"));
         vista.mostrarMensaje("Mascota: " + mascota);
     }
 
+    /** Reemplaza todos los datos de una mascota existente (PUT). */
     private void reemplazarMascota() {
         int id = vista.leerId("mascota");
         Mascota actualizada = mascotaRepository.actualizar(id, vista.leerMascota());
         vista.mostrarMensaje("Mascota actualizada: " + actualizada);
     }
 
+    /** Elimina una mascota; la API responde 409 si tiene citas (DELETE). */
     private void eliminarMascota() {
         mascotaRepository.eliminar(vista.leerId("mascota"));
         vista.mostrarMensaje("Mascota eliminada.");
@@ -147,6 +157,7 @@ public class VetCareController {
 
     // ---------- Citas ----------
 
+    /** Despacha la opción elegida en el submenú de citas. */
     private void ejecutarCitas(int opcion) {
         switch (opcion) {
             case 1 -> registrarCita();
@@ -159,16 +170,19 @@ public class VetCareController {
         }
     }
 
+    /** Pide los datos a la vista y crea la cita en la API (POST). */
     private void registrarCita() {
         Cita creada = citaRepository.crear(vista.leerCita());
         vista.mostrarMensaje("Cita registrada: " + creada);
     }
 
+    /** Busca una cita por id y la muestra (GET por id). */
     private void consultarCita() {
         Cita cita = citaRepository.buscarPorId(vista.leerId("cita"));
         vista.mostrarMensaje("Cita: " + cita);
     }
 
+    /** Reemplaza todos los datos de una cita existente (PUT). */
     private void reemplazarCita() {
         int id = vista.leerId("cita");
         Cita nueva = vista.leerCita();
@@ -177,6 +191,7 @@ public class VetCareController {
         vista.mostrarMensaje("Cita actualizada: " + actualizada);
     }
 
+    /** Elimina una cita (DELETE). */
     private void eliminarCita() {
         citaRepository.eliminar(vista.leerId("cita"));
         vista.mostrarMensaje("Cita eliminada.");

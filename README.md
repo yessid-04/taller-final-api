@@ -25,6 +25,8 @@ Un dueño tiene varias mascotas y una mascota tiene varias citas.
 | Maven | 3.9 o superior |
 | Git | Versión actual |
 
+Para comprobar que todo está instalado, ejecute `python --version`, `java -version`, `mvn -v` y `git --version`. Si `mvn` no se reconoce, instale Maven desde https://maven.apache.org/download.cgi y agregue su carpeta `bin` al `PATH`.
+
 ## Instalación y ejecución
 
 ### 1. API
